@@ -1,0 +1,17 @@
+{
+  "run_means": [
+    0.7719298245614035,
+    0.7719298245614035,
+    0.7719298245614035
+  ],
+  "mean": 0.7719298245614036,
+  "std": 1.1102230246251565e-16,
+  "num_runs": 3,
+  "num_samples": 30000,
+  "num_features": 10,
+  "max_examples": 60,
+  "seed": 1,
+  "dataset": "religion",
+  "algorithm": "tree",
+  "explainer": "parzen"
+}

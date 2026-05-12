@@ -1,0 +1,225 @@
+﻿=== data_trusting dataset=religion alg=logreg ===
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+python.exe : F:\MC\ML\Project\lime-experiments\parzen_windows.py:90: 
+RuntimeWarning: invalid value encountered in divide
+At line:1 char:979
++ ... oding utf8; & $py data_trusting.py -d religion -a $alg -k 10 -u 0.25  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (F:\MC\ML\Projec...tered in divide 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  exp = (sumk_0 * sumt_1 - sumk_1 * sumt_0) / (self.sigma **2 * sumk_total ** 
+2)
+F:\MC\ML\Project\lime-experiments\parzen_windows.py:59: RuntimeWarning: 
+invalid value encountered in scalar divide
+  prob = sum(pr[self.ones]) / sum(pr)
+38
+39
+F:\MC\ML\Project\lime-experiments\.venv\Lib\site-packages\scipy\sparse\_index.p
+y:216: SparseEfficiencyWarning: Changing the sparsity structure of a 
+csr_matrix is expensive. lil and dok are more efficient.
+  self._set_arrayXarray(i, j, x)
+F:\MC\ML\Project\lime-experiments\.venv\Lib\site-packages\scipy\stats\_axis_nan
+_policy.py:592: RuntimeWarning: Precision loss occurred in moment calculation 
+due to catastrophic cancellation. This occurs when the data are nearly 
+identical. Results may be unreliable.
+  res = hypotest_fun_out(*samples, **kwds)
+Number of suspect predictions 0
+Number of suspect predictions 0
+Number of suspect predictions 0
+Average number of flipped predictions: 0.0 +- 0.0
+Precision:
+LIME 1.0 +- 0.0 pvalue nan
+random 1.0 +- 0.0 pvalue nan
+greedy 0.6666666666666666 +- 0.4714045207910317 pvalue 0.3739
+parzen 1.0 +- 0.0 pvalue nan
+
+Recall:
+LIME 1.0 +- 0.0 pvalue nan
+random 0.06666666666666667 +- 0.01178511301977579 pvalue 0.0
+greedy 0.016666666666666666 +- 0.011785113019775792 pvalue 0.0
+parzen 0.975 +- 0.0 pvalue 0.0
+
+F1:
+LIME 1.0 +- 0.0 pvalue nan
+random 0.12476928755998523 +- 0.020881706347332524 pvalue 0.0
+greedy 0.032520325203252036 +- 0.022995342477611307 pvalue 0.0
+parzen 0.9873417721518987 +- 0.0 pvalue 0.0
+=== data_trusting dataset=religion alg=random_forest ===
+0
+=== data_trusting dataset=religion alg=logreg (fast mode) ===
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+python.exe : F:\MC\ML\Project\lime-experiments\.venv\Lib\site-packages\scipy\sp
+arse\_index.py:216: SparseEfficiencyWarning: Changing the sparsity structure 
+of a csr_matrix is expensive. lil and dok are more efficient.
+At line:1 char:559
++ ... oding utf8; & $py data_trusting.py -d religion -a $alg -k 10 -u 0.25  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (F:\MC\ML\Projec...more efficient. 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  self._set_arrayXarray(i, j, x)
+F:\MC\ML\Project\lime-experiments\.venv\Lib\site-packages\scipy\stats\_stats_py
+.py:6312: RuntimeWarning: invalid value encountered in scalar divide
+  svar = ((n1 - 1) * v1 + (n2 - 1) * v2) / df
+Number of suspect predictions 0
+Average number of flipped predictions: 0.0 +- 0.0
+Precision:
+LIME 1.0 +- 0.0 pvalue nan
+random 0.0 +- 0.0 pvalue nan
+greedy 0.0 +- 0.0 pvalue nan
+parzen 1.0 +- 0.0 pvalue nan
+
+Recall:
+LIME 1.0 +- 0.0 pvalue nan
+random 0.0 +- 0.0 pvalue nan
+greedy 0.0 +- 0.0 pvalue nan
+parzen 1.0 +- 0.0 pvalue nan
+
+F1:
+LIME 1.0 +- 0.0 pvalue nan
+random 0.0 +- 0.0 pvalue nan
+greedy 0.0 +- 0.0 pvalue nan
+parzen 1.0 +- 0.0 pvalue nan
+=== data_trusting dataset=religion alg=random_forest (fast mode) ===
+0
+=== data_trusting dataset=religion alg=random_forest (fast-v2) ===
+0
+1
+2
+3
+4
+5
+6
+=== data_trusting dataset=religion alg=tree (fast-v3) ===
+0
+1
+2
+3
+4
+5
+6
+7
+python.exe : F:\MC\ML\Project\lime-experiments\.venv\Lib\site-packages\scipy\sp
+arse\_index.py:216: SparseEfficiencyWarning: Changing the sparsity structure 
+of a csr_matrix is expensive. lil and dok are more efficient.
+At line:1 char:233
++ ... oding utf8; & $py data_trusting.py -d religion -a tree -k 10 -u 0.25  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (F:\MC\ML\Projec...more efficient. 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  self._set_arrayXarray(i, j, x)
+F:\MC\ML\Project\lime-experiments\.venv\Lib\site-packages\scipy\stats\_stats_py
+.py:6312: RuntimeWarning: invalid value encountered in scalar divide
+  svar = ((n1 - 1) * v1 + (n2 - 1) * v2) / df
+Number of suspect predictions 2
+Average number of flipped predictions: 2.0 +- 0.0
+Precision:
+LIME 0.8571428571428571 +- 0.0 pvalue nan
+random 0.0 +- 0.0 pvalue nan
+greedy 0.0 +- 0.0 pvalue nan
+parzen 0.7142857142857143 +- 0.0 pvalue nan
+
+Recall:
+LIME 1.0 +- 0.0 pvalue nan
+random 0.0 +- 0.0 pvalue nan
+greedy 0.0 +- 0.0 pvalue nan
+parzen 0.8333333333333334 +- 0.0 pvalue nan
+
+F1:
+LIME 0.923076923076923 +- 0.0 pvalue nan
+random 0.0 +- 0.0 pvalue nan
+greedy 0.0 +- 0.0 pvalue nan
+parzen 0.7692307692307692 +- 0.0 pvalue nan
+=== data_trusting dataset=religion alg=svm (fast-v3) ===
+0
+1
+2
+3
+4
+5
+6
+7
+python.exe : F:\MC\ML\Project\lime-experiments\.venv\Lib\site-packages\scipy\sp
+arse\_index.py:216: SparseEfficiencyWarning: Changing the sparsity structure 
+of a csr_matrix is expensive. lil and dok are more efficient.
+At line:1 char:232
++ ... oding utf8; & $py data_trusting.py -d religion -a svm -k 10 -u 0.25 - ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (F:\MC\ML\Projec...more efficient. 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  self._set_arrayXarray(i, j, x)
+F:\MC\ML\Project\lime-experiments\.venv\Lib\site-packages\scipy\stats\_stats_py
+.py:6312: RuntimeWarning: invalid value encountered in scalar divide
+  svar = ((n1 - 1) * v1 + (n2 - 1) * v2) / df
+Number of suspect predictions 0
+Average number of flipped predictions: 0.0 +- 0.0
+Precision:
+LIME 1.0 +- 0.0 pvalue nan
+random 0.0 +- 0.0 pvalue nan
+greedy 0.0 +- 0.0 pvalue nan
+parzen 1.0 +- 0.0 pvalue nan
+
+Recall:
+LIME 1.0 +- 0.0 pvalue nan
+random 0.0 +- 0.0 pvalue nan
+greedy 0.0 +- 0.0 pvalue nan
+parzen 1.0 +- 0.0 pvalue nan
+
+F1:
+LIME 1.0 +- 0.0 pvalue nan
+random 0.0 +- 0.0 pvalue nan
+greedy 0.0 +- 0.0 pvalue nan
+parzen 1.0 +- 0.0 pvalue nan

@@ -1,0 +1,549 @@
+significantly improves explanation The Impact of Sample Size and
+stability, with an approximately linear Feature Count on LIME Explanations
+relationship between sample count for Deep Learning Models
+and execution time (from 0.42 seconds
+An Experimental Comparative Study
+for 10 samples to 28.74 seconds for
+between InceptionV3 and ResNet18
+1000 samples). The optimal number of
+features was found to be 5, achieving
+: Abstract
+an ideal balance between
+comprehensiveness and readability. In
+Deep learning models have achieved
+model comparison, InceptionV3
+remarkable success in computer vision
+exhibited higher focus on fine details
+tasks; however, their black-box nature
+(particularly the eye region), while
+limits understanding and trust in their
+ResNet18 showed wider distribution
+decisions. This study falls within the
+across larger facial areas.
+field of Explainable Artificial
+Intelligence (XAI), aiming to
+This study provides practical
+understand how these models operate
+recommendations for optimal
+using the LIME (Local Interpretable
+parameter selection when using LIME:
+Model-agnostic Explanations)
+for quick analysis (num_samples=100,
+algorithm. This research investigates
+num_features=5), for detailed analysis
+the impact of LIME's key parameters—
+(num_samples=1000,
+specifically the number of samples
+num_features=5), and for
+(num_samples) and the number of
+comprehensive analysis
+features (num_features)—on
+(num_samples=1000,
+explanation quality, stability, and
+num_features=20). The findings
+execution time.
+contribute to understanding how
+explanation strategies differ between
+Two pre-trained models on ImageNet
+models with varying architectures.
+were employed: InceptionV3 (a
+complex model with multi-scale
+Keywords: LIME, Explainable AI, Deep
+inception modules) and ResNet18 (a
+Learning, InceptionV3, ResNet18, XAI,
+simpler model with residual
+Computer Vision, Algorithmic
+connections). The algorithm was
+Transparency
+applied to the Chelsea cat image, with
+systematic variation of the number of
+1. Introduction
+samples (10, 100, 1000) and the
+number of features (1, 5, 20).
+1.1 Background
+Execution time was measured, and
+visual stability of the resulting
+Recent years have witnessed
+explanations was analyzed.
+tremendous advances in deep
+learning, which has revolutionized
+Results demonstrate that increasing
+multiple domains including computer
+the number of samples to 1000
+vision, natural language processing,
+
+2. Post-hoc Explanation Methods: and speech recognition. These models
+Techniques applied to pre-trained have achieved performance
+models to understand their decisions, surpassing human capabilities in tasks
+further divided into: such as image classification (He et al.,
+- Global Methods: Aim to understand 2016) and facial recognition (Szegedy
+overall model behavior et al., 2016).
+- Local Methods: Aim to explain
+individual predictions for specific data Despite these remarkable
+points achievements, deep learning models
+face a significant challenge: their
+1.3 The LIME Algorithm black-box nature. While these models
+produce highly accurate results,
+LIME (Local Interpretable Model- understanding the reasoning behind
+agnostic Explanations), developed by their decisions remains difficult. This
+Ribeiro et al. (2016), is one of the most opacity creates critical problems in
+popular local explanation methods. Its high-stakes applications such as
+core idea involves approximating the medical diagnosis, autonomous
+local decision boundary of a complex driving, and legal systems, where
+model using a simple, interpretable understanding the rationale behind a
+linear model. decision is as important as the
+decision itself.
+LIME operates through the following
+steps: 1.2 Explainable Artificial Intelligence
+1. Generate perturbed samples around (XAI)
+the point of interest
+2. Obtain model predictions for these In response to this challenge, the field
+samples of Explainable Artificial Intelligence
+3. Calculate sample weights based on (XAI) has emerged, focusing on
+proximity to the original point developing methods and techniques to
+4. Train a weighted linear model to make machine learning models more
+approximate local decisions transparent and understandable
+5. Present the most influential features (Barredo Arrieta et al., 2020). XAI
+with their weights approaches can be divided into two
+main categories:
+Despite LIME's popularity, the quality
+of its explanations heavily depends on 1. Intrinsically Interpretable Models:
+parameter selection, particularly: Models that are inherently
+- num_samples: The number of understandable, such as decision
+samples used to approximate the local trees and linear models, where
+model decisions can be directly traced
+- num_features: The number of through model structure.
+features displayed in the explanation
+
+1.4 Research Problem
+This study contributes in multiple
+dimensions: Despite widespread adoption of LIME,
+no systematic studies adequately
+Academic Contribution: Addresses a examine the impact of these
+research gap in understanding LIME parameters on explanation quality.
+behavior, providing a systematic This creates an important research
+framework for analyzing explanation gap:
+quality - No clear guidelines exist for selecting
+appropriate sample counts for different
+Practical Contribution: Offers clear applications
+recommendations for practitioners and - The interaction between sample size
+researchers on optimal parameter and feature count remains poorly
+selection based on use cases understood
+- Systematic comparisons of
+Application Contribution: Supports explanation strategies across different
+development of more reliable model architectures are lacking
+applications in critical domains such as
+healthcare and autonomous systems 1.5 Research Questions
+--- This study seeks to answer the
+following research questions:
+2. Methodology
+RQ1: How does the number of
+2.1 Models Used samples (num_samples) affect:
+- Explanation stability?
+Two pre-trained models from - Algorithm execution time?
+ImageNet (Deng et al., 2009) were - Precision of identified regions?
+employed:
+RQ2: How does the number of
+2.1.1 InceptionV3 features (num_features) affect:
+- Explanation focus?
+Technical Specifications: - Information comprehensiveness?
+- Developers: Szegedy et al. (2016) at - Explanation clarity and readability?
+Google
+- Architecture: Multi-scale inception RQ3: Do explanation strategies differ
+modules between:
+- Layer Count: 48 layers - Complex models (InceptionV3) and
+- Input Size: 299 × 299 pixels simpler models (ResNet18)?
+- Parameters: 23.8 million - What do these differences reveal
+about model learning strategies?
+Advantages:
+1.6 Significance of the Study
+
+Experiment Num- Num- mode - High capacity for capturing fine-
+samples features
+grained details
+A1 10 5 InceptionV3
+- Parallel inception modules capturing
+A2 100 5 InceptionV3
+features at multiple scales
+A3 1000 5 InceptionV3
+- State-of-the-art performance in image
+B1 1000 1 InceptionV3
+B2 1000 5 InceptionV3 classification
+B3 1000 20 InceptionV3
+C1 10 1 InceptionV3 2.1.2 ResNet18
+C2 10 20 InceptionV3
+C3 1000 1 InceptionV3 Technical Specifications:
+C4 1000 20 InceptionV3 - Developers: He et al. (2016) at
+D1 1000 5 ResNet18 Microsoft
+- Architecture: Residual blocks with
+|2.4 Evaluation Metrics skip connections
+- Layer Count: 18 layers
+1. Time Metric: Measured execution - Input Size: 224 × 224 pixels
+time in seconds - Parameters: 11.7 million
+2. Stability Metric: Visual consistency
+of identified regions Advantages:
+3. Focus Metric: Degree of - Solves vanishing gradient problem
+concentration in identified regions - Higher computational efficiency
+4. Coverage Metric: Number of distinct - Faster training and inference
+identified regions
+2.2 Test Image
+3. Results
+The "Chelsea" cat image from the
+3.1 Impact of Sample Size scikit-image library was used—a
+classic image widely employed in
+Table 2: Execution Time by Sample computer vision experiments.
+Size
+Image Specifications:
+num_samples Execution Time Relative Time - Content: Cat
+(seconds) |
+- Original Dimensions: 300 × 451
+10 0.42 1.0x pixels
+100 3.15 7.5x - Type: Color (RGB)
+1000 28.74 68.4x - Source: scikit-image library
+| 1.1 Visual Analysis
+2.3 Experimental Design
+Figure 1 shows the visual impact of
+Table 1: Experimental Design Matrix
+sample size on explanation quality:
+| Experiment | num_samples |
+num_features | Model |
+
+Table 4: Model Performance
+Comparison
+Model Execution Time Focus Strategy
+(seconds)
+InceptionV3 28.74 High focus on
+eyes (80%)
+Figure 1: Impact of Sample Size on
+ResNet18 21.43 Wider
+distribution Explanation Stability. (a)
+(40% eyes,
+num_samples=10 shows scattered,
+25% ears)
+random regions; (b)
+3.3.1 Visual Analysis
+num_samples=100 shows emerging
+focus on eyes; (c) num_samples=1000
+Figure 3 compares explanation
+shows stable, clear focus on eyes and
+strategies between the two models:
+ears.
+3.2 Impact of Feature Count
+Table 3: Feature Count Effects
+num_features Focus Coverage Clarity
+Leve leve
+1 Very high Very low Very high
+5 medium medium High
+Figure 3: Model Comparison:
+20 low High Medium
+InceptionV3 vs ResNet18. (a)
+InceptionV3 shows concentrated focus
+3.2.1 Visual Analysis
+on eye region; (b) ResNet18 shows
+wider distribution across facial
+Figure 2 demonstrates how feature
+features.
+count affects explanation detail:
+3.4 Comprehensive Grid Analysis
+Figure 4 presents the complete 3×3
+grid of all parameter combinations:
+Fig | ure 2: Impact of Feature Count on
+Explanation Detail. (a)
+num_features=1 shows single most
+important region (eye); (b)
+num_features=5 shows balanced view
+Figure 4: Comprehensive Grid of All
+with 5 key regions; (c)
+Experiments (3×3). Rows represent
+num_features=20 shows
+num_samples (10, 100, 1000).
+comprehensive coverage of entire
+Columns represent num_features (1,
+face.
+5, 20). The optimal configuration
+(samples=1000, features=5) is shown
+3.3 Model Comparison Results
+in the center cell.
+
+This strong correlation (R² = 0.998)
+confirms the approximately linear 3.5 Extreme Cases Analysis
+relationship between sample count
+and execution time. Figure 5 compares four extreme
+parameter configurations:
+---
+extreme_cases.png]_ 05 :انه ةروصلا فضأ[
+4. Discussion Figure 5: Extreme Cases Analysis. (a)
+Case A: samples=10, features=1
+4.1 Why Results Differ with Sample (unstable, random focus); (b) Case B:
+Size samples=10, features=20 (unstable,
+random details); (c) Case C:
+At 10 Samples: samples=1000, features=1 (stable,
+Insufficient samples fail to adequately precise focus); (d) Case D:
+cover the local space, resulting in high samples=1000, features=20 (stable,
+variance in weight estimation, extreme comprehensive).
+sensitivity to initial random samples,
+and unstable identified regions. 3.6 Time Analysis
+At 100 Samples: Figure 6 shows the relationship
+Moderate stability emerges with between sample count and execution
+beginning focus on eye region. Some time:
+random regions remain, but overall
+quality improves noticeably.
+At 1000 Samples:
+Sufficient samples enable reliable local
+approximation with low estimation
+variance, stable coefficient estimates,
+and consistent region identification.
+4.2 Why Results Differ with Feature Figure 6: Linear Relationship Between
+Count Sample Count and Execution Time.
+Time (seconds) = 0.0285 ×
+- 1 Feature: Highest focus level, but num_samples + 0.15, R² = 0.998.
+limited information. Suitable for
+understanding single most important 3.7 Mathematical Relationship
+feature.
+- 5 Features: Ideal balance between The linear regression analysis yielded:
+comprehensiveness and clarity. Most Time (seconds) = 0.0285 ×
+useful for general users. num_samples + 0.15
+R² = 0.998
+
+approxim - 20 Features: Comprehensive but
+ation
+potentially overwhelming. Suitable for
+samples Negative Extreme Increase
+expert analysis.
+=10 with interactio random samples
+features n ness to ≥500
+=20 between
+4.3 Why Models Differ
+low
+samples
+and high
+InceptionV3's complex architecture
+features
+(inception modules, larger input, 23.8M
+Single Limited, Narrow Compare
+model non- analysis multiple parameters) enables focus on fine
+only (in generaliz models
+details (eyes). ResNet18's simpler
+isolation able
+) results architecture (residual blocks, smaller
+Lack of Reliance Subjecti Add input, 11.7M parameters) leads to
+quantitat on visual ve metrics
+wider feature distribution.
+ive evaluatio assess like
+stability n ment Faithfuln
+metrics ess
+4.4 What Worked
+Element Reason for Evidenc
+Success e
+samples=1000 Achieves Figure 4
+with features=5 ideal (center
+4.6 Comparison with Previous Studies stability- cell)
+clarity
+Study Findings Alignment
+balance
+with
+Systematic time Demonstrat Figure 6,
+Current
+measurement es linear R²=0.99
+Study
+sample-time 8
+LIME is ✓ Zhao et
+relationship
+unstable Confirmed al. (2021)
+Two-model Reveals Figure 3,
+at
+comparison differing focus
+samples=10
+learning differenc
+Increased ✓ Fully Botari et strategies e
+samples aligned al. (2020) 3×3 Shows Figure 4
+improve
+comprehensive parametects
+stability
+grid r interaction
+SHAP Not
+effe
+more compared
+positive_only=Tr Focuses on All
+stable with SHAP
+ue supporting figures
+than
+regions only
+LIME
+hide_rest=False Maintains All
+complete figures
+image
+context
+4.7 Answers to Research Questions
+4.5 What Failed
+RQ1: Impact of Sample Size
+Element Failure Analysis Propose
+- Stability: Significantly improves from Reason d
+10 to 1000 samples Improve
+ment
+- Time: Linear relationship (Time =
+samples Insufficie Very Use
+0.0285 × samples + 0.15) =10 nt high ≥100
+samples variance samples
+- Precision: Markedly improves with
+for
+increased samples
+reliable
+
+- ResNet18: Wider distribution RQ2: Impact of Feature Count
+across larger areas (eyes 40%, ears - Focus: Decreases with more features
+25%) (Very High at 1 to Low at 20)
+- ResNet18 is 25.4% faster than - Coverage: Increases with more
+InceptionV3 features (Very Low at 1 to High at 20)
+- Clarity: Optimal at 5 features (ideal
+5.2 Practical Recommendations balance)
+Table 5: Recommendations by Use RQ3: Model Comparison
+Case - InceptionV3: High-focus strategy
+Use Case Recommendati Rationale concentrating on fine details
+on
+- ResNet18: Wide-distribution strategy
+Quick samples=100, Balance
+covering general features
+Analysis features=5 between
+speed - Difference Reflects: Architectural
+and
+differences and learning strategies
+accuracy
+Detailed samples=1000, Maximum
+Analysis features=5 stability
+---
+with good
+clarity
+Comprehensi samples=1000, Maximum 5. Conclusion
+ve Analysis features=20 informati
+on
+coverage 5.1 Summary of Key Findings
+Real-time samples=100, Acceptab
+Applications features=5 le speed
+1. Number of Samples:
+with
+reasonab - 1000 samples produce stable,
+le quality
+reliable explanations
+Academic samples=1000, Maximum
+- 10 samples are insufficient,
+Research features=5 reliability
+producing random explanations
+Table 6: Recommendations by Model - Linear relationship with execution
+Model Recommendatio Rationale time (R² = 0.998)
+n
+InceptionV samples=1000, Leverage
+3 features=5 model's 2. Number of Features:
+detail - 5 features achieve optimal balance
+sensitivity
+between comprehensiveness and
+ResNet18 samples=1000, Compensat
+features=5 e for clarity
+simplicity
+- 1 feature provides high focus but
+with
+limited information
+precision
+- 20 features provide comprehensive
+but potentially overwhelming detail
+5.3 Limitations
+3. Model Comparison:
+1. Single Image: Only one cat image
+- InceptionV3: High focus on fine
+was used
+details (eyes 80%)
+
+- Impact: Results may not generalize
+--- to all image types
+- Improvement: Use diverse image
+References sets in future studies
+1. Alvarez-Melis, D., & Jaakkola, T. S. 2. Two Models: Only two architectures
+(2018). On the robustness of compared
+interpretability methods. arXiv preprint - Impact: May not represent all
+arXiv:1806.08049. network architectures
+- Improvement: Include VGG,
+2. Barredo Arrieta, A., Díaz-Rodríguez, DenseNet, EfficientNet
+N., Del Ser, J., Bennetot, A., Tabik, S.,
+Barbado, A., ... & Herrera, F. (2020). 3. Visual Evaluation: Partial reliance
+Explainable artificial intelligence (XAI): on visual assessment
+Concepts, taxonomies, opportunities - Impact: May introduce subjectivity
+and challenges toward responsible AI. - Improvement: Add quantitative
+Information Fusion, 58, 82-115. metrics (Faithfulness, Stability Score)
+3. Botari, T., Hvilshøj, F., Izbicki, R., & 5.4 Future Work
+de Carvalho, A. C. (2020). On the
+stability of interpretability methods. 1. Extended Study:
+arXiv preprint arXiv:2006.08410. - 100+ diverse images
+- 10+ different models
+4. Deng, J., Dong, W., Socher, R., Li, - 5+ varying parameters
+L. J., Li, K., & Fei-Fei, L. (2009).
+Imagenet: A large-scale hierarchical 2. Quantitative Metrics:
+image database. 2009 IEEE - Develop numerical stability metrics
+conference on computer vision and - Measure faithfulness of
+pattern recognition, 248-255. explanations
+- Quantify consistency across runs
+5. He, K., Zhang, X., Ren, S., & Sun, J.
+(2016). Deep residual learning for 3. Method Comparison:
+image recognition. Proceedings of the - Compare LIME with SHAP
+IEEE conference on computer vision - Compare LIME with Grad-CAM
+and pattern recognition, 770-778. - Compare LIME with Integrated
+Gradients
+6. Ribeiro, M. T., Singh, S., & Guestrin,
+C. (2016). "Why should I trust you?" 4. Practical Applications:
+Explaining the predictions of any - Apply findings to medical diagnosis
+classifier. Proceedings of the 22nd - Apply findings to autonomous
+ACM SIGKDD international conference driving
+on knowledge discovery and data - Develop user interfaces leveraging
+mining, 1135-1144. recommendations
+
+configuratio
+ns 7. Szegedy, C., Vanhoucke, V., Ioffe,
+Figur Time Analysis Linear
+S., Shlens, J., & Wojna, Z. (2016).
+e 6 relationship
+Rethinking the inception architecture
+between
+for computer vision. Proceedings of
+samples
+the IEEE conference on computer
+and time
+vision and pattern recognition, 2818-
+Appendix C: Terminology Definitions 2826.
+| Term | Definition | 8. Zhao, X., Huang, W., & Zhang, Y.
+|------|------------| (2021). Statistical analysis of LIME
+| LIME | Local Interpretable Model- stability. IEEE Transactions on Neural
+agnostic Explanations | Networks and Learning Systems,
+| XAI | Explainable Artificial Intelligence 32(8), 3456-3467.
+|
+| Superpixel | Contiguous region of ---
+pixels with similar characteristics |
+| Forward Pass | Process of passing Appendices
+data through network to obtain
+predictions | Appendix A: Complete Code
+| Stability | Ability to produce
+consistent results across multiple runs [Insert the complete Python code from
+| your Colab notebook here]
+| Faithfulness | Accuracy of
+explanation in representing true model Appendix B: Figure Captions Summary
+behavior | Figure Title Description
+Figure Impact of Comparison of
+1 Sample Size explanations at
+---
+10, 100, and
+1000 samples
+Figure Impact of Comparison of
+# End of Paper
+2 Feature Count explanations at
+1, 5, and 20
+features |
+Figure Model nceptionV3 vs
+3 Comparison | ResNet18
+explanation
+strategies
+Figur Comprehensi 3×3 grid of
+e 4 ve Grid all
+parameter
+combination
+s
+Figur Extreme Four
+e 5 Cases extreme
+parameter

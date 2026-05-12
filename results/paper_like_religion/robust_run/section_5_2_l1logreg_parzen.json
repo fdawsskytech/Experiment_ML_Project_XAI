@@ -1,0 +1,19 @@
+{
+  "run_means": [
+    0.18421052631578946,
+    0.24333333333333332,
+    0.23684210526315788,
+    0.2605263157894737,
+    0.4403508771929825
+  ],
+  "mean": 0.2730526315789474,
+  "std": 0.08744480561435301,
+  "num_runs": 5,
+  "num_samples": 2000,
+  "num_features": 10,
+  "max_examples": 20,
+  "seed": 42,
+  "dataset": "religion",
+  "algorithm": "l1logreg",
+  "explainer": "parzen"
+}

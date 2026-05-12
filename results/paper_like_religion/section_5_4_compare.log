@@ -1,0 +1,84 @@
+﻿=== compare_classifiers dataset=religion pick=submodular (fast-v3) ===
+python.exe : Traceback (most recent call last):
+At line:1 char:583
++ ... oding utf8; & $py compare_classifiers.py -d religion -o out_comparing ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last) 
+   ::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "F:\MC\ML\Project\lime-experiments\compare_classifiers.py", line 196, 
+in <module>
+    main()
+  File "F:\MC\ML\Project\lime-experiments\compare_classifiers.py", line 162, 
+in main
+    pick1, pick2 = pick_function(pickled_map, 'lime', B)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\MC\ML\Project\lime-experiments\compare_classifiers.py", line 143, 
+in <lambda>
+    pick_function = lambda a,b,c : submodular_pick(a,b,c, 
+use_explanation_weights=True)
+                                   
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\MC\ML\Project\lime-experiments\compare_classifiers.py", line 75, in 
+submodular_pick
+    return greedy(fn1, B), greedy(fn2, B)
+           ^^^^^^^^^^^^^^
+  File "F:\MC\ML\Project\lime-experiments\compare_classifiers.py", line 46, in 
+greedy
+    all_items.remove(best_item)
+    ^^^^^^^^^^^^^^^^
+AttributeError: 'range' object has no attribute 'remove'
+=== compare_classifiers dataset=religion pick=random (fast-v3) ===
+python.exe : Traceback (most recent call last):
+At line:1 char:583
++ ... oding utf8; & $py compare_classifiers.py -d religion -o out_comparing ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last) 
+   ::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "F:\MC\ML\Project\lime-experiments\compare_classifiers.py", line 196, 
+in <module>
+    main()
+  File "F:\MC\ML\Project\lime-experiments\compare_classifiers.py", line 162, 
+in main
+    pick1, pick2 = pick_function(pickled_map, 'lime', B)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\MC\ML\Project\lime-experiments\compare_classifiers.py", line 90, in 
+random_pick
+    list_ = np.random.choice(range(len(pickled_map['exps1'][explainer])), B, 
+replace=False)
+            
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "numpy/random/mtrand.pyx", line 1025, in 
+numpy.random.mtrand.RandomState.choice
+ValueError: Cannot take a larger sample than population when 'replace=False'
+=== compare_classifiers dataset=religion pick=random (fast-v3) ===
+Mean accuracy:
+lime 0.0
+parzen 1.0
+random 1.0
+greedy 0.0
+random_choice 0.0
+=== compare_classifiers dataset=religion pick=submodular (fast-v3) ===
+Mean accuracy:
+lime 1.0
+parzen 0.0
+random 1.0
+greedy 1.0
+random_choice 1.0
+=== compare_classifiers dataset=religion pick=random (fast-v3) ===
+Mean accuracy:
+lime 0.0
+parzen 0.0
+random 1.0
+greedy 0.0
+random_choice 0.0
+=== compare_classifiers dataset=religion pick=submodular (fast-v3) ===
+Mean accuracy:
+lime 1.0
+parzen 1.0
+random 1.0
+greedy 1.0
+random_choice 0.0

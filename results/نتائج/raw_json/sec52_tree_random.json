@@ -1,0 +1,17 @@
+{
+  "run_means": [
+    0.05263157894736842,
+    0.07017543859649122,
+    0.10526315789473684
+  ],
+  "mean": 0.07602339181286549,
+  "std": 0.021881037349555214,
+  "num_runs": 3,
+  "num_samples": 30000,
+  "num_features": 10,
+  "max_examples": 60,
+  "seed": 1,
+  "dataset": "religion",
+  "algorithm": "tree",
+  "explainer": "random"
+}

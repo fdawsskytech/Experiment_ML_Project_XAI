@@ -1,0 +1,17 @@
+{
+  "run_means": [
+    0.07333333333333333,
+    0.01,
+    0.075
+  ],
+  "mean": 0.05277777777777778,
+  "std": 0.03025610845375578,
+  "num_runs": 3,
+  "num_samples": 30000,
+  "num_features": 10,
+  "max_examples": 60,
+  "seed": 1,
+  "dataset": "religion",
+  "algorithm": "l1logreg",
+  "explainer": "random"
+}

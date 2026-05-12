@@ -1,0 +1,55 @@
+F:\MC\ML\Project\lime-experiments\parzen_windows.py:90: RuntimeWarning: invalid value encountered in divide
+  exp = (sumk_0 * sumt_1 - sumk_1 * sumt_0) / (self.sigma **2 * sumk_total ** 2)
+F:\MC\ML\Project\lime-experiments\parzen_windows.py:90: RuntimeWarning: invalid value encountered in divide
+  exp = (sumk_0 * sumt_1 - sumk_1 * sumt_0) / (self.sigma **2 * sumk_total ** 2)
+F:\MC\ML\Project\lime-experiments\parzen_windows.py:90: RuntimeWarning: invalid value encountered in divide
+  exp = (sumk_0 * sumt_1 - sumk_1 * sumt_0) / (self.sigma **2 * sumk_total ** 2)
+
+=== Run 1 / 3 (seed= 1 ) ===
+Vectorizing... Done
+Training...
+religion
+Done
+
+Dataset: religion
+classifier: l1logreg
+  processed 10 examples; current mean test score: 0.7083
+  processed 20 examples; current mean test score: 0.8125
+  processed 30 examples; current mean test score: 0.7986
+  processed 40 examples; current mean test score: 0.7292
+  processed 60 examples; current mean test score: 0.6463
+Run average test: 0.6333333333333333
+
+=== Run 2 / 3 (seed= 2 ) ===
+Vectorizing... Done
+Training...
+religion
+Done
+
+Dataset: religion
+classifier: l1logreg
+  processed 10 examples; current mean test score: 0.7083
+  processed 20 examples; current mean test score: 0.8125
+  processed 30 examples; current mean test score: 0.7986
+  processed 40 examples; current mean test score: 0.7292
+  processed 60 examples; current mean test score: 0.6463
+Run average test: 0.6333333333333333
+
+=== Run 3 / 3 (seed= 3 ) ===
+Vectorizing... Done
+Training...
+religion
+Done
+
+Dataset: religion
+classifier: l1logreg
+  processed 10 examples; current mean test score: 0.7083
+  processed 20 examples; current mean test score: 0.8125
+  processed 30 examples; current mean test score: 0.7986
+  processed 40 examples; current mean test score: 0.7292
+  processed 60 examples; current mean test score: 0.6463
+Run average test: 0.6333333333333333
+
+=== Aggregate over runs ===
+Average test: 0.6333333333333333 +- 0.0
+Saved metrics to F:\MC\ML\Project\lime-experiments\results\نتائج\raw_json\sec52_l1logreg_parzen.json

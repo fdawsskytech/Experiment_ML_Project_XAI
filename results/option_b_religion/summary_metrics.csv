@@ -1,0 +1,9 @@
+model,vectorizer,accuracy,precision,f1,train_time_seconds
+logreg,binary_bow,0.9573,0.9412,0.9581,0.9048
+svm_rbf,binary_bow,0.9482,0.9349,0.9489,31.3039
+logreg,tfidf,0.9421,0.9618,0.9408,0.5382
+tree,binary_bow,0.9207,0.9313,0.9198,1.6223
+tree,tfidf,0.9024,0.8882,0.9042,3.423
+random_forest,binary_bow,0.8841,0.8387,0.8914,1.1944
+random_forest,tfidf,0.8689,0.8135,0.8796,1.3117
+svm_rbf,tfidf,0.7652,0.7023,0.7968,82.4662

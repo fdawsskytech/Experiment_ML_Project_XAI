@@ -1,0 +1,271 @@
+{
+  "dataset": "religion",
+  "num_features": 10,
+  "num_rounds": 5,
+  "percent_untrustworthy": 0.25,
+  "max_explain_examples": 30,
+  "classification": [
+    {
+      "model": "random_forest",
+      "label": "Random Forest (RF)",
+      "accuracy": 0.8567,
+      "f1": 0.8676,
+      "precision": 0.8063,
+      "train_time_seconds": 0.2864
+    },
+    {
+      "model": "logreg_l2",
+      "label": "LogReg L2 (LR)",
+      "accuracy": 0.9573,
+      "f1": 0.9581,
+      "precision": 0.9412,
+      "train_time_seconds": 0.598
+    },
+    {
+      "model": "neighbors",
+      "label": "K-NN (NN)",
+      "accuracy": 0.747,
+      "f1": 0.7348,
+      "precision": 0.7718,
+      "train_time_seconds": 0.0019
+    },
+    {
+      "model": "svm",
+      "label": "SVM RBF",
+      "accuracy": 0.9482,
+      "f1": 0.9489,
+      "precision": 0.9349,
+      "train_time_seconds": 27.863
+    }
+  ],
+  "data_trusting": {
+    "random_forest": {
+      "label": "Random Forest (RF)",
+      "precision": {
+        "LIME": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "parzen": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "greedy": {
+          "mean": 0.8,
+          "std": 0.4
+        },
+        "random": {
+          "mean": 1.0,
+          "std": 0.0
+        }
+      },
+      "recall": {
+        "LIME": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "parzen": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "greedy": {
+          "mean": 0.0667,
+          "std": 0.0422
+        },
+        "random": {
+          "mean": 0.0867,
+          "std": 0.04
+        }
+      },
+      "f1": {
+        "LIME": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "parzen": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "greedy": {
+          "mean": 0.1221,
+          "std": 0.0745
+        },
+        "random": {
+          "mean": 0.157,
+          "std": 0.0676
+        }
+      }
+    },
+    "logreg_l2": {
+      "label": "LogReg L2 (LR)",
+      "precision": {
+        "LIME": {
+          "mean": 0.9867,
+          "std": 0.0267
+        },
+        "parzen": {
+          "mean": 0.9857,
+          "std": 0.0286
+        },
+        "greedy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "random": {
+          "mean": 0.8,
+          "std": 0.4
+        }
+      },
+      "recall": {
+        "LIME": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "parzen": {
+          "mean": 0.9324,
+          "std": 0.0212
+        },
+        "greedy": {
+          "mean": 0.0605,
+          "std": 0.0386
+        },
+        "random": {
+          "mean": 0.0671,
+          "std": 0.0468
+        }
+      },
+      "f1": {
+        "LIME": {
+          "mean": 0.9931,
+          "std": 0.0138
+        },
+        "parzen": {
+          "mean": 0.958,
+          "std": 0.0185
+        },
+        "greedy": {
+          "mean": 0.1117,
+          "std": 0.0659
+        },
+        "random": {
+          "mean": 0.1222,
+          "std": 0.0826
+        }
+      }
+    },
+    "neighbors": {
+      "label": "K-NN (NN)",
+      "precision": {
+        "LIME": {
+          "mean": 0.96,
+          "std": 0.08
+        },
+        "parzen": {
+          "mean": 0.96,
+          "std": 0.08
+        },
+        "greedy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "random": {
+          "mean": 0.4,
+          "std": 0.4899
+        }
+      },
+      "recall": {
+        "LIME": {
+          "mean": 0.96,
+          "std": 0.08
+        },
+        "parzen": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "greedy": {
+          "mean": 0.58,
+          "std": 0.04
+        },
+        "random": {
+          "mean": 0.08,
+          "std": 0.098
+        }
+      },
+      "f1": {
+        "LIME": {
+          "mean": 0.9556,
+          "std": 0.0544
+        },
+        "parzen": {
+          "mean": 0.9778,
+          "std": 0.0444
+        },
+        "greedy": {
+          "mean": 0.7333,
+          "std": 0.0333
+        },
+        "random": {
+          "mean": 0.1333,
+          "std": 0.1633
+        }
+      }
+    },
+    "svm": {
+      "label": "SVM RBF",
+      "precision": {
+        "LIME": {
+          "mean": 0.9867,
+          "std": 0.0267
+        },
+        "parzen": {
+          "mean": 0.9857,
+          "std": 0.0286
+        },
+        "greedy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "random": {
+          "mean": 1.0,
+          "std": 0.0
+        }
+      },
+      "recall": {
+        "LIME": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "parzen": {
+          "mean": 0.9324,
+          "std": 0.0212
+        },
+        "greedy": {
+          "mean": 0.0671,
+          "std": 0.0293
+        },
+        "random": {
+          "mean": 0.1086,
+          "std": 0.0403
+        }
+      },
+      "f1": {
+        "LIME": {
+          "mean": 0.9931,
+          "std": 0.0138
+        },
+        "parzen": {
+          "mean": 0.958,
+          "std": 0.0185
+        },
+        "greedy": {
+          "mean": 0.1244,
+          "std": 0.0515
+        },
+        "random": {
+          "mean": 0.1934,
+          "std": 0.0685
+        }
+      }
+    }
+  }
+}

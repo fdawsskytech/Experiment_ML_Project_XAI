@@ -1,0 +1,52 @@
+
+=== Run 1 / 3 (seed= 1 ) ===
+Vectorizing... Done
+Training...
+religion
+Done
+
+Dataset: religion
+classifier: tree
+  processed 10 examples; current mean test score: 1.0
+  processed 20 examples; current mean test score: 1.0
+  processed 30 examples; current mean test score: 1.0
+  processed 40 examples; current mean test score: 1.0
+  processed 50 examples; current mean test score: 1.0
+  processed 60 examples; current mean test score: 1.0
+Run average test: 1.0
+
+=== Run 2 / 3 (seed= 2 ) ===
+Vectorizing... Done
+Training...
+religion
+Done
+
+Dataset: religion
+classifier: tree
+  processed 10 examples; current mean test score: 1.0
+  processed 20 examples; current mean test score: 1.0
+  processed 30 examples; current mean test score: 1.0
+  processed 40 examples; current mean test score: 1.0
+  processed 50 examples; current mean test score: 1.0
+  processed 60 examples; current mean test score: 1.0
+Run average test: 1.0
+
+=== Run 3 / 3 (seed= 3 ) ===
+Vectorizing... Done
+Training...
+religion
+Done
+
+Dataset: religion
+classifier: tree
+  processed 10 examples; current mean test score: 1.0
+  processed 20 examples; current mean test score: 1.0
+  processed 30 examples; current mean test score: 1.0
+  processed 40 examples; current mean test score: 1.0
+  processed 50 examples; current mean test score: 1.0
+  processed 60 examples; current mean test score: 1.0
+Run average test: 1.0
+
+=== Aggregate over runs ===
+Average test: 1.0 +- 0.0
+Saved metrics to F:\MC\ML\Project\lime-experiments\results\نتائج\raw_json\sec52_tree_lime.json

@@ -1,0 +1,201 @@
+{
+  "metadata": {
+    "dataset": "religion",
+    "class_names": [
+      "atheism",
+      "christianity"
+    ],
+    "train_size": 1310,
+    "test_size": 328,
+    "train_class_balance": {
+      "atheism": 655,
+      "christianity": 655
+    },
+    "test_class_balance": {
+      "atheism": 164,
+      "christianity": 164
+    }
+  },
+  "results": [
+    {
+      "model": "logreg",
+      "vectorizer": "binary_bow",
+      "accuracy": 0.9573,
+      "precision": 0.9412,
+      "f1": 0.9581,
+      "train_time_seconds": 0.9048,
+      "confusion_matrix": [
+        [
+          154,
+          10
+        ],
+        [
+          4,
+          160
+        ]
+      ]
+    },
+    {
+      "model": "svm_rbf",
+      "vectorizer": "binary_bow",
+      "accuracy": 0.9482,
+      "precision": 0.9349,
+      "f1": 0.9489,
+      "train_time_seconds": 31.3039,
+      "confusion_matrix": [
+        [
+          153,
+          11
+        ],
+        [
+          6,
+          158
+        ]
+      ]
+    },
+    {
+      "model": "logreg",
+      "vectorizer": "tfidf",
+      "accuracy": 0.9421,
+      "precision": 0.9618,
+      "f1": 0.9408,
+      "train_time_seconds": 0.5382,
+      "confusion_matrix": [
+        [
+          158,
+          6
+        ],
+        [
+          13,
+          151
+        ]
+      ]
+    },
+    {
+      "model": "tree",
+      "vectorizer": "binary_bow",
+      "accuracy": 0.9207,
+      "precision": 0.9313,
+      "f1": 0.9198,
+      "train_time_seconds": 1.6223,
+      "confusion_matrix": [
+        [
+          153,
+          11
+        ],
+        [
+          15,
+          149
+        ]
+      ]
+    },
+    {
+      "model": "tree",
+      "vectorizer": "tfidf",
+      "accuracy": 0.9024,
+      "precision": 0.8882,
+      "f1": 0.9042,
+      "train_time_seconds": 3.423,
+      "confusion_matrix": [
+        [
+          145,
+          19
+        ],
+        [
+          13,
+          151
+        ]
+      ]
+    },
+    {
+      "model": "random_forest",
+      "vectorizer": "binary_bow",
+      "accuracy": 0.8841,
+      "precision": 0.8387,
+      "f1": 0.8914,
+      "train_time_seconds": 1.1944,
+      "confusion_matrix": [
+        [
+          134,
+          30
+        ],
+        [
+          8,
+          156
+        ]
+      ]
+    },
+    {
+      "model": "random_forest",
+      "vectorizer": "tfidf",
+      "accuracy": 0.8689,
+      "precision": 0.8135,
+      "f1": 0.8796,
+      "train_time_seconds": 1.3117,
+      "confusion_matrix": [
+        [
+          128,
+          36
+        ],
+        [
+          7,
+          157
+        ]
+      ]
+    },
+    {
+      "model": "svm_rbf",
+      "vectorizer": "tfidf",
+      "accuracy": 0.7652,
+      "precision": 0.7023,
+      "f1": 0.7968,
+      "train_time_seconds": 82.4662,
+      "confusion_matrix": [
+        [
+          100,
+          64
+        ],
+        [
+          13,
+          151
+        ]
+      ]
+    }
+  ],
+  "best_by_f1": {
+    "model": "logreg",
+    "vectorizer": "binary_bow",
+    "accuracy": 0.9573,
+    "precision": 0.9412,
+    "f1": 0.9581,
+    "train_time_seconds": 0.9048,
+    "confusion_matrix": [
+      [
+        154,
+        10
+      ],
+      [
+        4,
+        160
+      ]
+    ]
+  },
+  "fastest_model": {
+    "model": "logreg",
+    "vectorizer": "tfidf",
+    "accuracy": 0.9421,
+    "precision": 0.9618,
+    "f1": 0.9408,
+    "train_time_seconds": 0.5382,
+    "confusion_matrix": [
+      [
+        158,
+        6
+      ],
+      [
+        13,
+        151
+      ]
+    ]
+  }
+}

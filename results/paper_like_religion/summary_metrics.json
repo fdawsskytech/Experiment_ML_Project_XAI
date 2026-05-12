@@ -1,0 +1,95 @@
+{
+  "section_5_2": {
+    "l1logreg": {
+      "lime": 0.7777777777777778,
+      "parzen": 0.7407407407407407,
+      "greedy": 0.8148148148148148,
+      "random": 0.05555555555555555
+    },
+    "tree": {
+      "lime": 0.6666666666666666,
+      "parzen": 0.8888888888888888,
+      "greedy": 0.3333333333333333,
+      "random": 0.0
+    }
+  },
+  "section_5_3": {
+    "logreg": {
+      "precision": {
+        "LIME": 1.0,
+        "random": 0.0,
+        "greedy": 0.0,
+        "parzen": 1.0
+      },
+      "recall": {
+        "LIME": 1.0,
+        "random": 0.0,
+        "greedy": 0.0,
+        "parzen": 1.0
+      },
+      "f1": {
+        "LIME": 1.0,
+        "random": 0.0,
+        "greedy": 0.0,
+        "parzen": 1.0
+      },
+      "suspect_predictions_mean": 0.0
+    },
+    "svm": {
+      "precision": {
+        "LIME": 1.0,
+        "random": 0.0,
+        "greedy": 0.0,
+        "parzen": 1.0
+      },
+      "recall": {
+        "LIME": 1.0,
+        "random": 0.0,
+        "greedy": 0.0,
+        "parzen": 1.0
+      },
+      "f1": {
+        "LIME": 1.0,
+        "random": 0.0,
+        "greedy": 0.0,
+        "parzen": 1.0
+      },
+      "suspect_predictions_mean": 0.0
+    },
+    "tree": {
+      "precision": {
+        "LIME": 0.8571428571428571,
+        "random": 0.0,
+        "greedy": 0.0,
+        "parzen": 0.7142857142857143
+      },
+      "recall": {
+        "LIME": 1.0,
+        "random": 0.0,
+        "greedy": 0.0,
+        "parzen": 0.8333333333333334
+      },
+      "f1": {
+        "LIME": 0.923076923076923,
+        "random": 0.0,
+        "greedy": 0.0,
+        "parzen": 0.7692307692307692
+      },
+      "suspect_predictions_mean": 2.0
+    }
+  },
+  "section_5_4": {
+    "random_pick": 1.0,
+    "submodular_pick": 1.0
+  },
+  "notes": {
+    "dataset": "religion",
+    "mode": "paper-like fast reproduction",
+    "limitations": [
+      "The exact multi_polarity datasets from the README were not present in the workspace, so the experiments were run on the available religion dataset.",
+      "Runtime was reduced via max_examples/num_samples and lighter 5.3/5.4 settings to make end-to-end execution feasible in-session.",
+      "Section 5.3 random_forest remained too slow for practical completion and is omitted from the structured summary.",
+      "Section 5.4 required Python 3 compatibility fixes in compare_classifiers.py and relaxed generation constraints to guarantee at least one comparison artifact."
+    ]
+  }
+}

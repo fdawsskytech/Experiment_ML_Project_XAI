@@ -1,0 +1,72 @@
+﻿=== evaluate_explanations dataset=religion alg=l1logreg explainer=lime ===
+Vectorizing... Done
+Training...
+religion
+Done
+
+Dataset: religion
+classifier: l1logreg
+Average test:  0.7777777777777778
+=== evaluate_explanations dataset=religion alg=l1logreg explainer=parzen ===
+Vectorizing... Done
+Training...
+religion
+Done
+
+Dataset: religion
+classifier: l1logreg
+Average test:  0.7407407407407407
+=== evaluate_explanations dataset=religion alg=l1logreg explainer=greedy ===
+Vectorizing... Done
+Training...
+religion
+Done
+
+Dataset: religion
+classifier: l1logreg
+Average test:  0.8148148148148148
+=== evaluate_explanations dataset=religion alg=l1logreg explainer=random ===
+Vectorizing... Done
+Training...
+religion
+Done
+
+Dataset: religion
+classifier: l1logreg
+Average test:  0.05555555555555555
+=== evaluate_explanations dataset=religion alg=tree explainer=lime ===
+Vectorizing... Done
+Training...
+religion
+Done
+
+Dataset: religion
+classifier: tree
+Average test:  0.6666666666666666
+=== evaluate_explanations dataset=religion alg=tree explainer=parzen ===
+Vectorizing... Done
+Training...
+religion
+Done
+
+Dataset: religion
+classifier: tree
+Average test:  0.8888888888888888
+=== evaluate_explanations dataset=religion alg=tree explainer=greedy ===
+Vectorizing... Done
+Training...
+religion
+Done
+
+Dataset: religion
+classifier: tree
+Average test:  0.3333333333333333
+=== evaluate_explanations dataset=religion alg=tree explainer=random ===
+Vectorizing... Done
+Training...
+religion
+Done
+
+Dataset: religion
+classifier: tree
+Average test:  0.0

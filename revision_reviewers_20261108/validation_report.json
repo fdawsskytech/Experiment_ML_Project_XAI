@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "checks": [
+    "hand-computed metrics and positive-class reversal",
+    "Parzen finite differences and stable probability",
+    "complete unique factorial prediction records",
+    "shared ground truth across explainers and k",
+    "primary counts independently reconstructed",
+    "no exact Religion train/test text overlap",
+    "no SMS split-index overlap",
+    "all SMS records and counts reconstructed",
+    "original DOCX SHA256 unchanged"
+  ],
+  "versions": {
+    "python": "3.11.1",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "sklearn": "1.8.0"
+  },
+  "transformer_versions": {
+    "python": "3.11.1",
+    "sklearn": "1.5.2",
+    "torch": "2.4.1+cpu",
+    "transformers": "4.44.2"
+  }
+}
